@@ -29,7 +29,7 @@ projeto/
 ## 2. Datasets e Ficheiros Necessários
 
 Os datasets não estão incluídos no repositório GitHub devido à sua dimensão. Devem ser descarregados através do link do Google Drive do projeto:
-[text](https://drive.google.com/drive/folders/1AlZvUMdt7oyU2J9FQeb9hs-lumLLuM9l?usp=sharing)
+[Pasta Datasets - Drive Google](https://drive.google.com/drive/folders/1AlZvUMdt7oyU2J9FQeb9hs-lumLLuM9l?usp=sharing)
 
 Após o descarregamento, manter a pasta `Datasets` na raiz do projeto, respeitando a estrutura apresentada.
 
