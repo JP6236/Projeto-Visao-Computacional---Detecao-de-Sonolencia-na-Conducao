@@ -140,7 +140,7 @@ options = vision.FaceLandmarkerOptions(base_options=base_options, output_face_bl
 NOME_JANELA = 'Pipeline Robusto: MediaPipe + MobileNetV2 (CLAHE)'
 cv2.namedWindow(NOME_JANELA, cv2.WINDOW_AUTOSIZE)
 
-cap = cv2.VideoCapture(0)
+cap = cv2.VideoCapture(1)
 time.sleep(0.5)
 
 if not cap.isOpened():

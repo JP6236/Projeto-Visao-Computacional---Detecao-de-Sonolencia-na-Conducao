@@ -5,8 +5,4 @@ venv/
 env/
 .DS_Store
 Thumbs.db
-dataset_hibrido_final/
-dataset_olhos_wflw/
-mrlEyes_2018_01/
-WFLW_annotations/
-WFLW_images/
+Datasets/
