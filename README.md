@@ -42,8 +42,8 @@ Os ficheiros `modelo_ocular_robusto.keras` e `face_landmarker.task` também são
 Clonar o repositório:
 
 ```bash
-git clone <https://github.com/JP6236/Projeto-Visao-Computacional---Detecao-de-Sonolencia-na-Conducao>
-cd <Deteção de Sonolência na Condução>
+git clone https://github.com/JP6236/Projeto-Visao-Computacional---Detecao-de-Sonolencia-na-Conducao
+cd Projeto-Visao-Computacional---Detecao-de-Sonolencia-na-Conducao
 ```
 
 Instalar as dependências:

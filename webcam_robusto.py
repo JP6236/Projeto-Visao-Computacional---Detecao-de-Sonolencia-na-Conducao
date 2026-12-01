@@ -140,7 +140,7 @@ options = vision.FaceLandmarkerOptions(base_options=base_options, output_face_bl
 NOME_JANELA = 'Pipeline Robusto: MediaPipe + MobileNetV2 (CLAHE)'
 cv2.namedWindow(NOME_JANELA, cv2.WINDOW_AUTOSIZE)
 
-cap = cv2.VideoCapture(1)
+cap = cv2.VideoCapture(0)
 time.sleep(0.5)
 
 if not cap.isOpened():
@@ -247,7 +247,7 @@ with vision.FaceLandmarker.create_from_options(options) as landmarker:
                     (10, h - 20), cv2.FONT_HERSHEY_SIMPLEX, 0.52, (255, 255, 0), 2)
         
         # Alerta visual crítico de fadiga
-        if perclos >= 0.75 and len(historico_sonolencia) > 30:
+        if perclos >= 0.45 and len(historico_sonolencia) > 30:
             cv2.rectangle(frame, (0, 0), (w, h), (0, 0, 255), 10)
             cv2.putText(frame, "ALERTA: FADIGA DETETADA!", (w // 2 - 180, h // 2), 
                         cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 2)

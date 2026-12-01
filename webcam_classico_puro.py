@@ -94,7 +94,7 @@ ALPHA_EMA = 0.25
 # Parâmetros de calibragem e PERCLOS
 FRAMES_CALIBRACAO = 60
 JANELA_PERCLOS = 60
-LIMIAR_PERCLOS_ALERTA = 0.80
+LIMIAR_PERCLOS_ALERTA = 0.45
 
 
 def aplicar_clahe_cinza(gray_img):
